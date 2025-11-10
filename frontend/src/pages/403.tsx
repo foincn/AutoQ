@@ -1,0 +1,8 @@
+const ForbiddenPage = () => (
+  <div>
+    <h1>403 Forbidden</h1>
+    <p>You do not have permission to view this resource.</p>
+  </div>
+);
+
+export default ForbiddenPage;
